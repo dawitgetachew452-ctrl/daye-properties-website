@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daye Properties & Consultancy | Premium Real Estate & Investment Advice</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for professional look and feel */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Light gray background */
+        }
+        .brand-primary {
+            background-color: #0d47a1; /* Deep Blue for professionalism */
+        }
+        .brand-text-primary {
+            color: #0d47a1;
+        }
+        .brand-accent {
+            background-color: #4CAF50; /* Green accent for growth/trust */
+        }
+        .hover-lift:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo/Brand Name -->
+                <a href="#" class="flex-shrink-0">
+                    <h1 class="text-2xl font-bold brand-text-primary">DAYE
+                        <span class="text-gray-800">P&C</span>
+                    </h1>
+                </a>
+                
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-600 hover:brand-text-primary transition duration-150">Home</a>
+                    <a href="#services" class="text-gray-600 hover:brand-text-primary transition duration-150">Services</a>
+                    <a href="#properties" class="text-gray-600 hover:brand-text-primary transition duration-150">Properties</a>
+                    <a href="#about" class="text-gray-600 hover:brand-text-primary transition duration-150">About Us</a>
+                    <a href="#contact" class="brand-accent text-white px-4 py-2 rounded-lg font-semibold hover:bg-green-600 transition duration-150">Get In Touch</a>
+                </nav>
+
+                <!-- Mobile Menu Button (Hamburger) -->
+                <button id="mobile-menu-button" class="md:hidden p-2 rounded-md text-gray-700 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500">
+                    <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50">Home</a>
+                <a href="#services" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50">Services</a>
+                <a href="#properties" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50">Properties</a>
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50">About Us</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-white brand-primary hover:bg-blue-800">Get In Touch</a>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section id="home" class="brand-primary text-white py-20 md:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-4">
+                Your Trusted Partner in Property and Investment, We Buy What We Trust.
+            </h2>
+            <p class="text-xl mb-8 opacity-90 max-w-3xl mx-auto">
+                Daye Properties & Consultancy offers bespoke solutions for buying, selling, letting, and strategic real estate investment advice.
+            </p>
+            <a href="#services" class="brand-accent text-white px-8 py-4 text-lg rounded-xl font-bold hover:bg-green-600 transition duration-300 shadow-xl">
+                Explore Our Services
+            </a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-3xl font-extrabold text-gray-900 text-center mb-12">
+                What We Offer
+            </h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1: Property Sales & Lettings -->
+                <div class="p-6 bg-white rounded-xl shadow-lg border-t-4 border-blue-500 hover-lift transition duration-300">
+                    <div class="brand-text-primary text-3xl mb-4">🏠</div>
+                    <h4 class="text-xl font-semibold mb-3 text-gray-900">Residential & Commercial Agency</h4>
+                    <p class="text-gray-600">
+                        Expert brokerage for buying, selling, and leasing properties. We connect premium assets with qualified buyers and tenants swiftly and securely.
+                    </p>
+                </div>
+
+                <!-- Service 2: Investment Consultancy -->
+                <div class="p-6 bg-white rounded-xl shadow-lg border-t-4 border-blue-500 hover-lift transition duration-300">
+                    <div class="brand-text-primary text-3xl mb-4">📈</div>
+                    <h4 class="text-xl font-semibold mb-3 text-gray-900">Strategic Investment Advice</h4>
+                    <p class="text-gray-600">
+                        Maximize your returns with tailored advice on property portfolios, market trends, and risk assessment for short and long-term gains.
+                    </p>
+                </div>
+
+                <!-- Service 3: Property Management -->
+                <div class="p-6 bg-white rounded-xl shadow-lg border-t-4 border-blue-500 hover-lift transition duration-300">
+                    <div class="brand-text-primary text-3xl mb-4">🛠️</div>
+                    <h4 class="text-xl font-semibold mb-3 text-gray-900">Comprehensive Management</h4>
+                    <p class="text-gray-600">
+                        Hands-off management services including maintenance, tenant liaison, and financial reporting, ensuring your investment operates smoothly.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Featured Properties Section (Mock Data) -->
+    <section id="properties" class="py-16 sm:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-3xl font-extrabold text-gray-900 text-center mb-12">
+                Featured Properties
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Property Card 1 - The Galaxy Mall / City life Apartment -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift transition duration-300">
+                    <img src="uploaded:1.jpg-37702f6b-362c-4078-8444-2c8aff5c19a0" alt="Luxury Apartment Location-Kazanchis Near St. Urael church" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold brand-text-primary mb-2">The Galaxy Mall / City life Apartment </h4>
+                        <p class="text-gray-600 mb-4">starting from 115,000 per square | Central Business District</p>
+                        <ul class="flex justify-between text-sm text-gray-500">
+                            <li>🛏️ 1-3 Beds</li>
+                            <li>🚗 160 cars</li>
+                            <li>📐 1718 sq m</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Property Card 2 - Atlas Project -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift transition duration-300">
+                    <img src="uploaded:2.jpg-1c036373-3959-4aa7-83fc-6edbc2bab5e1" alt="Modern Home in Atlas Bole" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold brand-text-primary mb-2">Atlas Project</h4>
+                        <p class="text-gray-600 mb-4">For Sales | River Side View</p>
+                        <ul class="flex justify-between text-sm text-gray-500">
+                            <li>🏢 1 - 3 Beds</li>
+                            <li>🚗 53 cars Parking</li>
+                            <li>📐 610.6 sq m</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Property Card 3 (Bambis Project) -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift transition duration-300">
+                    <img src="uploaded:1.jpg-6fdb0432-8cb7-485b-b7d8-569164f40bb5" alt="Bambis Project - Current Construction Status" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold brand-text-primary mb-2">Bambis Project </h4>
+                        <p class="text-gray-600 mb-4">Bambis Infront of Bambis Supermarket</p>
+                        <ul class="flex justify-between text-sm text-gray-500">
+                            <li>🏢 1 - 2 Beds</li>
+                            <li>🚗 50 cars Parking</li>
+                            <li>📐 997 sq m</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-16 sm:py-24 brand-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-3xl font-extrabold mb-6">
+                Committed to Client Success
+            </h3>
+            <p class="text-lg max-w-4xl mx-auto opacity-90">
+                At Daye Properties & Consultancy, our mission is to deliver exceptional value through transparent, ethical, and results-driven service. We leverage deep market knowledge and a good network to ensure our clients achieve their highest property and investment goals. We're not just brokers; we are long-term strategic partners.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-3xl font-extrabold text-gray-900 text-center mb-10">
+                Let's Discuss Your Next Venture
+            </h3>
+            
+            <div class="bg-gray-50 p-8 rounded-xl shadow-2xl">
+                <form class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                        <input type="text" id="name" name="name" required
+                            class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700">Email Address/Phone Number</label>
+                        <input type="email" id="email" name="email" required
+                            class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label for="inquiry" class="block text-sm font-medium text-gray-700">Inquiry Type</label>
+                        <select id="inquiry" name="inquiry" required
+                            class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500">
+                            <option>General Inquiry</option>
+                            <option>Property Listing/Sale</option>
+                            <option>Investment Consultation</option>
+                            <option>Buying Worthy Home</option>
+                            <option>Property Management</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+                        <textarea id="message" name="message" rows="4" required
+                            class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500"></textarea>
+                    </div>
+                    <div>
+                        <button type="submit" class="w-full brand-accent text-white px-4 py-3 text-lg rounded-xl font-bold hover:bg-green-600 transition duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500">
+                            Send Message
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Instagram QR Code Section (Using provided image) -->
+    <section id="qrcode-section" class="py-16 bg-gray-50">
+        <div class="max-w-sm mx-auto px-4 sm:px-6 lg:px-8 text-center bg-white p-8 rounded-xl shadow-lg border-t-4 border-blue-500">
+            <h3 class="text-2xl font-bold brand-text-primary mb-4">Scan to Follow Us on Instagram</h3>
+            <p class="text-gray-600 mb-6">
+                Instantly connect with **DAYE\_PROPERTIES\_** to view our latest listings and property inspiration.
+            </p>
+            <!-- Static Instagram QR Code Image from the uploaded file -->
+            <img src="uploaded:daye_properties__qr.jpg-3aa958ac-046a-4f1a-ab69-b72b30c9a3d3" 
+                 alt="Instagram QR Code for DAYE_PROPERTIES_" 
+                 class="mx-auto w-48 h-48 sm:w-60 sm:h-60 border-4 border-pink-600/50 p-2 rounded-xl transition duration-300 hover:shadow-2xl"/>
+            <p class="mt-4 text-sm text-gray-700 font-semibold">@DAYE\_PROPERTIES\_</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="brand-primary text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+            
+            <!-- Company Info -->
+            <div>
+                <h5 class="text-xl font-bold mb-4">Daye Properties & Consultancy</h5>
+                <p class="text-sm opacity-80">Premium Real Estate Solutions.</p>
+                <p class="text-sm opacity-80 mt-2">© 2025 Daye Properties & Consultancy.</p>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h5 class="text-lg font-semibold mb-4">Quick Links</h5>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#home" class="hover:text-blue-200 transition">Home</a></li>
+                    <li><a href="#services" class="hover:text-blue-200 transition">Services</a></li>
+                    <li><a href="#properties" class="hover:text-blue-200 transition">Properties</a></li>
+                    <li><a href="#about" class="hover:text-blue-200 transition">Our Mission</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Details -->
+            <div>
+                <h5 class="text-lg font-semibold mb-4">Contact</h5>
+                <p class="text-sm opacity-80">Email: dayeproperties@gmail.com</p>
+                <p class="text-sm opacity-80">Phone: +251 955 971111/ +251 955 981111</p>
+                <p class="text-sm opacity-80 mt-2">Address: Bole sc, Addis Ababa, Ethiopia</p>
+            </div>
+
+            <!-- Social Media -->
+            <div>
+                <h5 class="text-lg font-semibold mb-4">Follow Us</h5>
+                <div class="flex space-x-4">
+                    <!-- Link 1: LinkedIn -->
+                    <a href="https://linkedin.com/dayepc" target="_blank" class="text-white hover:text-blue-200 transition" aria-label="LinkedIn">
+                        <!-- LinkedIn Icon -->
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.374-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                    <!-- Link 2: Instagram -->
+                    <a href="https://instagram.com/dayepc" target="_blank" class="text-white hover:text-blue-200 transition" aria-label="Instagram">
+                        <!-- Instagram Icon -->
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2c2.716 0 3.056.01 4.122.06 1.057.05 1.776.21 2.417.47.659.27 1.25.64 1.815 1.205.565.565.935 1.156 1.205 1.815.26.641.42 1.36.47 2.417.05 1.066.06 1.406.06 4.122s-.01 3.056-.06 4.122c-.05 1.057-.21 1.776-.47 2.417-.27.659-.64 1.25-1.205 1.815-.565.565-.935 1.156-1.205 1.815-.26-.641-.42-1.36-.47-2.417-.05-1.066-.06-1.406-.06-4.122s.01-3.056.06-4.122c.05-1.057.21-1.776.47-2.417.27-.659.64-1.25 1.205-1.815.565-.565 1.156-.935 1.815-1.205.641-.26 1.36-.42 2.417-.47c1.066-.05 1.406-.06 4.122-.06zm0-2c-2.766 0-3.1.01-4.184.06-1.08.05-1.928.216-2.617.502a4.992 4.992 0 00-1.81 1.05c-.524.524-.954 1.13-1.11 1.77-.285.689-.451 1.537-.502 2.617-.05 1.084-.06 1.418-.06 4.184s.01 3.1.06 4.184c.05 1.08.216 1.928.502 2.617a4.992 4.992 0 001.05 1.81c.524.524 1.13.954 1.77 1.11.689.285 1.537.451 2.617.502 1.084.05 1.418.06 4.184.06s3.1-.01 4.184-.06c1.08-.05 1.928-.216 2.617-.502a4.992 4.992 0 00-1.05-1.81c-.524-.524-1.13-.954-1.77-1.11-.689-.285-1.537-.451-2.617-.502-1.084-.05-1.418-.06-4.184-.06zm0 4.5c2.484 0 4.5 2.016 4.5 4.5s-2.016 4.5-4.5 4.5-4.5-2.016-4.5-4.5 2.016-4.5 4.5-4.5zm0-1c-3.033 0-5.5 2.467-5.5 5.5s2.467 5.5 5.5 5.5 5.5-2.467 5.5-5.5-2.467-5.5-5.5-5.5zm5.5-1.5c.552 0 1 .448 1 1s-.448 1-1 1-1-.448-1-1 .448-1 1-1z"/></svg>
+                    </a>
+                    <!-- Link 3: Facebook -->
+                    <a href="https://facebook.com/dayepc" target="_blank" class="text-white hover:text-blue-200 transition" aria-label="Facebook">
+                        <!-- Facebook Icon -->
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.867 4.253 10.742 9.805 11.834v-8.311h-3.008v-3.523h3.008v-2.736c0-2.983 1.787-4.632 4.542-4.632 1.309 0 2.682.235 2.682.235v2.955h-1.503c-1.48 0-1.944.921-1.944 1.865v2.21h3.325l-.532 3.523h-2.793v8.311c5.552-1.092 9.805-5.967 9.805-11.834z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for mobile menu toggle
+        const menuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Basic form submission handler (prevent default for demo)
+        document.querySelector('#contact form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // In a real application, you would send this data to a server (e.g., using fetch API)
+            
+            // Simple success message (since alert() is forbidden)
+            const formContainer = document.querySelector('#contact .shadow-2xl');
+            formContainer.innerHTML = `
+                <div class="text-center p-8 bg-green-50 rounded-xl">
+                    <h4 class="text-2xl font-bold brand-text-primary mb-3">Thank You!</h4>
+                    <p class="text-gray-700">Your message has been received. A consultant will be in touch shortly.</p>
+                </div>
+            `;
+        });
+    </script>
+</body>
+</html>
